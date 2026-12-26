@@ -1,6 +1,6 @@
 cask "claudemeter" do
-  version "1.5.0"
-  sha256 "73f66cc4b0fad95ce9afcea9fd51c863cf4b653c0a821286d72d5cf7550d282b"
+  version "1.6.0"
+  sha256 "e177bb08b53af154a208e37a02bcdb25018198b078b5ddcd59f2ff349edd89c7"
 
   url "https://github.com/lukecoopz/ClaudeMeter-1/releases/download/v#{version}/ClaudeMeter-#{version}.zip"
   name "ClaudeMeter"
