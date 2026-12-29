@@ -7,7 +7,7 @@ cask "claudemeter" do
   desc "macOS menu bar app for monitoring Claude.ai and Grok usage"
   homepage "https://github.com/lukecoopz/ClaudeMeter-1"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "ClaudeMeter.app"
 
