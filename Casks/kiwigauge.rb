@@ -1,6 +1,6 @@
 cask "kiwigauge" do
-  version "2.0.0"
-  sha256 "913b48200a9654a253bc9be22c83d35db6051c62fa6c2188257f09a1ab4c9917"
+  version "2.1.0"
+  sha256 "6b309b7e0412d9eb167c5e0d6f902efc7b97e4804ab973d2e2093c5b6aee5be0"
 
   url "https://github.com/lukecoopz/KiwiGauge/releases/download/v#{version}/KiwiGauge-#{version}.zip"
   name "KiwiGauge"
